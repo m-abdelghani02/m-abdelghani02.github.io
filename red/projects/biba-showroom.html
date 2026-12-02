@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hall VR · Congrès SIMDO · Sebastiano Lombardi, LunaXR</title>
+<meta name="description" content="Application VR autonome sur Meta Quest pour le XXIVe Congrès National SIMDO (BIBA Group, Italie), réalisée avec Discover in 360°. Développement VR : Sebastiano Lombardi (LunaXR).">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hall VR · Congrès SIMDO · Sebastiano Lombardi, LunaXR">
+<meta property="og:description" content="Application VR autonome sur Meta Quest pour le XXIVe Congrès National SIMDO (BIBA Group, Italie), réalisée avec Discover in 360°. Développement VR : Sebastiano Lombardi (LunaXR).">
+<meta property="og:image" content="https://m-abdelghani02.github.io/red/assets/img/hero-poster.webp">
+<meta name="theme-color" content="#120c0a">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t;var l=localStorage.getItem("lang")||(/^en/i.test(navigator.language)?"en":"fr");document.documentElement.lang=l}catch(e){}})()</script>
+<link rel="stylesheet" href="../assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="../css/site.css">
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/three.module.min.js","three/addons/":"../assets/vendor/three/addons/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html">Sebastiano Lombardi <svg class="brand__logo" viewBox="0 0 194 44" width="115" height="26" role="img" aria-label="LunaXR"><path class="logo-accent" d="M15 8 C28 1, 50 4, 52 20 C54 34, 34 43, 12 39 C29 39, 44 31, 44 20 C44 10, 30 6, 15 8 Z"/><path class="logo-fg" d="M11 13 H33 Q39 13 39 19 V26 Q39 32 33 32 H28 C26 32 25 28.5 22 28.5 C19 28.5 18 32 16 32 H11 Q5 32 5 26 V19 Q5 13 11 13 Z"/><path class="logo-bg" d="M12 16.5 H32 Q35.5 16.5 35.5 20 V24.5 Q35.5 28 32 28 H27.5 C25.5 28 24.5 25.2 22 25.2 C19.5 25.2 18.5 28 16.5 28 H12 Q8.5 28 8.5 24.5 V20 Q8.5 16.5 12 16.5 Z"/><path class="logo-accent" d="M27.5 18 H31 L28.2 26.5 H24.7 Z"/><path class="logo-fg" d="M62 12 H65.6 V28.5 H76 V32 H62 Z M81 12 H84.6 V25.2 C84.6 27.6 86.2 28.8 89 28.8 C91.8 28.8 93.4 27.6 93.4 25.2 V12 H97 V25.4 C97 29.8 93.8 32.3 89 32.3 C84.2 32.3 81 29.8 81 25.4 Z M103 32 V12 H106.6 L116.4 26.2 V12 H120 V32 H116.4 L106.6 17.8 V32 Z"/><path class="logo-fg" fill-rule="evenodd" d="M132.5 12 H136.5 L144 32 H140.1 L138.3 27 H130.7 L128.9 32 H125 Z M131.9 23.6 H137.1 L134.5 16.2 Z"/><path class="logo-accent" d="M150 12 H154.4 L168 32 H163.6 Z M163.6 12 H168 L154.4 32 H150 Z"/><path class="logo-accent" fill-rule="evenodd" d="M173 12 H183.5 C187.8 12 190.4 14.4 190.4 18.2 C190.4 21.1 188.7 23.1 185.9 23.9 L191.2 32 H186.8 L182 24.5 H176.6 V32 H173 Z M176.6 15.4 V21.2 H183.2 C185.5 21.2 186.8 20.1 186.8 18.3 C186.8 16.5 185.5 15.4 183.2 15.4 Z"/></svg></a>
+  <nav class="nav__links" id="menu" aria-label="Principale">
+    <a href="../index.html#projets" data-i18n="nav.work">Projets</a>
+    <a href="../index.html#apropos" data-i18n="nav.about">À propos</a>
+    <a href="../index.html#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="nav__tools">
+    <button class="pill" type="button" data-lang-toggle data-i18n="nav.lang" data-i18n-aria="nav.lang.aria" aria-label="Switch to English">EN</button>
+    <button class="pill" type="button" data-theme-toggle data-i18n-aria="nav.theme.aria" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+    <a class="pill pill--cta" href="../index.html#contact"><span data-i18n="nav.cta">Discutons</span><span aria-hidden="true">→</span></a>
+    <button class="pill menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu data-i18n="nav.menu">Menu</button>
+  </div>
+</header>
+<main id="main">
+  <section class="p-hero" aria-labelledby="p-title">
+    <a class="p-back" href="../index.html#projets"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 8H2M7 3L2 8l5 5"/></svg><span data-i18n="back">Tous les projets</span></a>
+    <h1 class="display" id="p-title" data-split data-i18n="biba.name">Hall VR · Congrès SIMDO</h1>
+    <p class="roll__meta" data-i18n="biba.meta">XXIVe Congrès National SIMDO (Italie) · Avec Discover in 360° pour BIBA Group · Octobre 2025</p>
+  </section>
+  <div class="p-cover"><img src="../assets/img/simdo-05-billboard.webp" width="1600" height="900" alt="Allée centrale du hall VR du XXIVe Congrès National SIMDO avec panneaux officiels et annuaire interactif des posters"></div>
+  <section class="p-body">
+    <div class="p-body__text">
+      <div class="case__block">
+        <h2 class="case__h" data-i18n="case.goal">Contexte &amp; objectif</h2>
+        <p data-i18n="biba.g1">Dans les grands congrès médicaux, les visiteurs passent souvent rapidement devant des dizaines d'affiches scientifiques sans prendre le temps de les lire. Pour le XXIVe Congrès National SIMDO (23 au 25 octobre 2025 à Vibo Valentia, Italie), nous avons conçu avec Discover in 360° et BIBA Group un hall VR déployé directement sur casques autonomes sur place.</p>
+      </div>
+      <div class="case__block">
+        <h2 class="case__h" data-i18n="case.solution">Ce qui a été mis en place</h2>
+        <ul class="case__list">
+          <li data-i18n="biba.s1"><strong>Navigation fluide dans le hall :</strong> déplacement par téléportation devant chaque stand ou accès direct à une étude depuis la carte interactive.</li>
+          <li data-i18n="biba.s2"><strong>Lecture confortable et vidéos :</strong> zoom haute résolution sur chaque affiche et lancement des vidéos de présentation liées aux recherches.</li>
+          <li data-i18n="biba.s3"><strong>Chasse aux objets cachés :</strong> mini-jeu intégré dans l'exposition avec suivi de progression et récompense pour encourager la visite complète.</li>
+          <li data-i18n="biba.s4"><strong>Accueil multilingue instantané :</strong> passage de l'italien à l'anglais d'un simple bouton pour accueillir facilement les congressistes internationaux.</li>
+        </ul>
+      </div>
+      <div class="case__block">
+        <h2 class="case__h" data-i18n="case.value">Valeur ajoutée &amp; résultats</h2>
+        <ul class="case__list">
+          <li data-i18n="biba.v1"><strong>Engagement mesurable sur le salon :</strong> les médecins s'arrêtent, explorent l'ensemble des stands et consultent réellement les travaux présentés.</li>
+          <li data-i18n="biba.v2"><strong>Stand autonome sans contrainte technique :</strong> application embarquée sur casques Meta Quest, utilisable rapidement sans PC ni installation lourde.</li>
+        </ul>
+      </div>
+    </div>
+    <aside>
+      <div class="credits"><p class="credits__h" data-i18n="credits">Générique</p><dl><div><dt data-i18n="biba.c1">Développement VR (Unity, C#)</dt><dd>Sebastiano L.</dd></div><div><dt data-i18n="biba.c2">Production</dt><dd>Discover in 360°</dd></div><div><dt data-i18n="biba.c3">Client</dt><dd>BIBA Group (SIMDO)</dd></div></dl></div>
+      <div class="credits"><p class="credits__h" data-i18n="p.stack">Outils</p><p>Unity 6, C#, XR Interaction Toolkit, XR Hands, Android (Meta Quest)</p></div>
+    </aside>
+  </section>
+  <section class="p-gallery" aria-labelledby="g-title">
+    <h2 id="g-title" data-i18n="p.gallery">Images</h2>
+    <div class="strip" data-develop><figure class="frame frame--wide"><span class="frame__no">01</span><img class="frame__img" src="../assets/img/simdo-01-hall.webp" width="1600" height="900" loading="lazy" alt="Vue d'ensemble du hall VR du XXIVe Congrès National SIMDO, stands BIBA Group et éclairage"></figure><figure class="frame"><span class="frame__no">02</span><img class="frame__img" src="../assets/img/simdo-05-billboard.webp" width="1600" height="900" loading="lazy" alt="Panneau du XXIVe Congrès National SIMDO et annuaire interactif ELENCO POSTER"></figure><figure class="frame"><span class="frame__no">03</span><img class="frame__img" src="../assets/img/simdo-06-pointer.webp" width="1600" height="900" loading="lazy" alt="Interaction au pointeur VR : boutons de zoom haute résolution et de vidéo sur un poster médical"></figure><figure class="frame"><span class="frame__no">04</span><img class="frame__img" src="../assets/img/simdo-02-zoom.webp" width="1600" height="900" loading="lazy" alt="Zoom haute résolution (- / +) pointé au laser VR pour lire une étude clinique SIMDO"></figure><figure class="frame"><span class="frame__no">05</span><img class="frame__img" src="../assets/img/simdo-09-zoom-wide.webp" width="1600" height="900" loading="lazy" alt="Visionneuse de poster médical ouverte au centre de l'allée avec contrôles de zoom"></figure><figure class="frame"><span class="frame__no">06</span><img class="frame__img" src="../assets/img/simdo-03-video.webp" width="1600" height="900" loading="lazy" alt="Lecture d'une vidéo de présentation médicale directement devant le poster en VR"></figure><figure class="frame"><span class="frame__no">07</span><img class="frame__img" src="../assets/img/simdo-04-trophy.webp" width="1600" height="900" loading="lazy" alt="Trophée doré personnalisé remporté lors de la chasse aux objets cachés dans le hall"></figure><figure class="frame"><span class="frame__no">08</span><img class="frame__img" src="../assets/img/simdo-07-posters.webp" width="1600" height="900" loading="lazy" alt="Allée d'affiches scientifiques suspendues avec contrôles de zoom et de lecture vidéo"></figure></div>
+  </section>
+  <a class="p-next" href="luna-ignis.html"><small class="mono" data-i18n="p.next">Projet suivant</small><span class="display" data-i18n="hse.name">Luna Ignis</span></a>
+  <section class="contact p-contact" aria-labelledby="contact-title">
+    <h2 class="display" id="contact-title" data-i18n="contact.title">Écrivez-moi.</h2>
+    <p class="contact__lede" data-i18n="contact.lede">Un projet de formation, un salon, une idée en réalité virtuelle ? Parlons-en.</p>
+    <a class="contact__mail" href="#">xxxxxxxxxx.xxxxxxxx@xxxxx.xxx</a>
+    <footer class="footer"><div class="footer__brand"><svg class="footer__logo" viewBox="0 0 194 44" width="150" height="34" role="img" aria-label="LunaXR"><path class="logo-accent" d="M15 8 C28 1, 50 4, 52 20 C54 34, 34 43, 12 39 C29 39, 44 31, 44 20 C44 10, 30 6, 15 8 Z"/><path class="logo-fg" d="M11 13 H33 Q39 13 39 19 V26 Q39 32 33 32 H28 C26 32 25 28.5 22 28.5 C19 28.5 18 32 16 32 H11 Q5 32 5 26 V19 Q5 13 11 13 Z"/><path class="logo-bg" d="M12 16.5 H32 Q35.5 16.5 35.5 20 V24.5 Q35.5 28 32 28 H27.5 C25.5 28 24.5 25.2 22 25.2 C19.5 25.2 18.5 28 16.5 28 H12 Q8.5 28 8.5 24.5 V20 Q8.5 16.5 12 16.5 Z"/><path class="logo-accent" d="M27.5 18 H31 L28.2 26.5 H24.7 Z"/><path class="logo-fg" d="M62 12 H65.6 V28.5 H76 V32 H62 Z M81 12 H84.6 V25.2 C84.6 27.6 86.2 28.8 89 28.8 C91.8 28.8 93.4 27.6 93.4 25.2 V12 H97 V25.4 C97 29.8 93.8 32.3 89 32.3 C84.2 32.3 81 29.8 81 25.4 Z M103 32 V12 H106.6 L116.4 26.2 V12 H120 V32 H116.4 L106.6 17.8 V32 Z"/><path class="logo-fg" fill-rule="evenodd" d="M132.5 12 H136.5 L144 32 H140.1 L138.3 27 H130.7 L128.9 32 H125 Z M131.9 23.6 H137.1 L134.5 16.2 Z"/><path class="logo-accent" d="M150 12 H154.4 L168 32 H163.6 Z M163.6 12 H168 L154.4 32 H150 Z"/><path class="logo-accent" fill-rule="evenodd" d="M173 12 H183.5 C187.8 12 190.4 14.4 190.4 18.2 C190.4 21.1 188.7 23.1 185.9 23.9 L191.2 32 H186.8 L182 24.5 H176.6 V32 H173 Z M176.6 15.4 V21.2 H183.2 C185.5 21.2 186.8 20.1 186.8 18.3 C186.8 16.5 185.5 15.4 183.2 15.4 Z"/></svg><span>© 2026 LunaXR · Sebastiano Lombardi · Xxxxx, Xxxxxxx</span></div><a href="#main" data-i18n="footer.top">Haut de page</a></footer>
+  </section>
+</main>
+<script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+<script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+<script src="../assets/vendor/gsap/SplitText.min.js" defer></script>
+<script src="../assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="../js/i18n.js" defer></script>
+<script src="../js/site.js" defer></script>
+</body>
+</html>

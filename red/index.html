@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sebastiano Lombardi · Développeur Full-Stack &amp; XR · Fondateur de LunaXR</title>
+<meta name="description" content="Sebastiano Lombardi, développeur Full-Stack &amp; XR et fondateur de LunaXR à Xxxxx, Xxxxxxx. Applications web/mobiles, formations et expériences en réalité virtuelle.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sebastiano Lombardi · Développeur Full-Stack &amp; XR · Fondateur de LunaXR">
+<meta property="og:description" content="Développeur Full-Stack &amp; XR, fondateur de LunaXR. Formations et expériences en réalité virtuelle, de l'idée jusqu'au casque.">
+<meta property="og:image" content="https://m-abdelghani02.github.io/red/assets/img/luna-ignis-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#120c0a">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t;var l=localStorage.getItem("lang")||(/^en/i.test(navigator.language)?"en":"fr");document.documentElement.lang=l}catch(e){}})()</script>
+<link rel="stylesheet" href="assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="css/site.css">
+<script type="importmap">{"imports":{"three":"./assets/vendor/three/three.module.min.js","three/addons/":"./assets/vendor/three/addons/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">Sebastiano Lombardi <svg class="brand__logo" viewBox="0 0 194 44" width="115" height="26" role="img" aria-label="LunaXR"><path class="logo-accent" d="M15 8 C28 1, 50 4, 52 20 C54 34, 34 43, 12 39 C29 39, 44 31, 44 20 C44 10, 30 6, 15 8 Z"/><path class="logo-fg" d="M11 13 H33 Q39 13 39 19 V26 Q39 32 33 32 H28 C26 32 25 28.5 22 28.5 C19 28.5 18 32 16 32 H11 Q5 32 5 26 V19 Q5 13 11 13 Z"/><path class="logo-bg" d="M12 16.5 H32 Q35.5 16.5 35.5 20 V24.5 Q35.5 28 32 28 H27.5 C25.5 28 24.5 25.2 22 25.2 C19.5 25.2 18.5 28 16.5 28 H12 Q8.5 28 8.5 24.5 V20 Q8.5 16.5 12 16.5 Z"/><path class="logo-accent" d="M27.5 18 H31 L28.2 26.5 H24.7 Z"/><path class="logo-fg" d="M62 12 H65.6 V28.5 H76 V32 H62 Z M81 12 H84.6 V25.2 C84.6 27.6 86.2 28.8 89 28.8 C91.8 28.8 93.4 27.6 93.4 25.2 V12 H97 V25.4 C97 29.8 93.8 32.3 89 32.3 C84.2 32.3 81 29.8 81 25.4 Z M103 32 V12 H106.6 L116.4 26.2 V12 H120 V32 H116.4 L106.6 17.8 V32 Z"/><path class="logo-fg" fill-rule="evenodd" d="M132.5 12 H136.5 L144 32 H140.1 L138.3 27 H130.7 L128.9 32 H125 Z M131.9 23.6 H137.1 L134.5 16.2 Z"/><path class="logo-accent" d="M150 12 H154.4 L168 32 H163.6 Z M163.6 12 H168 L154.4 32 H150 Z"/><path class="logo-accent" fill-rule="evenodd" d="M173 12 H183.5 C187.8 12 190.4 14.4 190.4 18.2 C190.4 21.1 188.7 23.1 185.9 23.9 L191.2 32 H186.8 L182 24.5 H176.6 V32 H173 Z M176.6 15.4 V21.2 H183.2 C185.5 21.2 186.8 20.1 186.8 18.3 C186.8 16.5 185.5 15.4 183.2 15.4 Z"/></svg></a>
+  <nav class="nav__links" id="menu" aria-label="Principale">
+    <a href="#projets" data-i18n="nav.work">Projets</a>
+    <a href="#apropos" data-i18n="nav.about">À propos</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="nav__tools">
+    <button class="pill" type="button" data-lang-toggle data-i18n="nav.lang" data-i18n-aria="nav.lang.aria" aria-label="Switch to English">EN</button>
+    <button class="pill" type="button" data-theme-toggle data-i18n-aria="nav.theme.aria" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+    <a class="pill pill--cta" href="#contact"><span data-i18n="nav.cta">Discutons</span><span aria-hidden="true">→</span></a>
+    <button class="pill menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu data-i18n="nav.menu">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <canvas class="hero__vr" aria-hidden="true"></canvas>
+    <div class="hero__grid">
+      <div class="hero__left">
+        <h1 class="hero__title display" id="hero-title" data-split>Sebastiano <span>Lombardi</span></h1>
+        <p class="hero__tag display" data-i18n="hero.title">Je développe des expériences VR <em>et des simulations 3D.</em></p>
+        <p class="hero__kicker mono" data-i18n="hero.kicker">Réalité virtuelle sur PC VR et Meta Quest</p>
+      </div>
+      <div class="hero__right">
+        <div class="hero__stage" aria-hidden="true"></div>
+        <div class="hero__side">
+          <p class="hero__role" data-i18n="hero.role">Développeur Full-Stack &amp; XR · Fondateur de LunaXR</p>
+          <p class="hero__sub" data-i18n="hero.sub">Applications web &amp; mobiles, interactions VR sous Unity, modèles 3D et déploiement sur casque.</p>
+          <ul class="hero__tags mono" aria-label="Compétences"><li>Unity</li><li>C#</li><li>UltimateXR</li><li>Blender</li><li>Substance Painter</li><li>React</li></ul>
+          <div class="hero__actions">
+            <a class="btn" href="#projets" data-magnetic><span data-i18n="hero.cta">Voir les projets</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="hero.cta2">Me contacter</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__bar mono">
+      <span>01 · LunaXR</span>
+      <span>VR / XR · 3D · Web</span>
+      <span data-i18n="hero.bar3">3 projets</span>
+      <a class="hero__scroll" href="#projets"><span aria-hidden="true">↓</span><span data-i18n="hero.bar4">Planche contact</span></a>
+    </div>
+    <span class="hero__rule" aria-hidden="true"></span>
+  </section>
+
+  <section class="hero__strip" aria-label="Aperçu des projets">
+    <div class="strip" data-develop>
+      <figure class="frame"><span class="frame__no">11A</span><img class="frame__img" src="assets/img/luna-ignis-shot-02-grab.webp" width="1280" height="720" data-i18n-alt="shot.02" alt="Un panneau par agent. Chaque support indique sur quels feux l'extincteur s'utilise et ceux où il est interdit, avec les pictogrammes réglementaires."></figure>
+      <figure class="frame"><span class="frame__no">12A</span><a href="projects/luna-ignis.html" aria-label="Luna Ignis"><img class="frame__img" src="assets/img/luna-ignis-shot-04-spray.webp" width="1280" height="720" data-i18n-alt="shot.04" alt="Température en direct. La jauge baisse quand le jet vise la base des flammes. Si le stagiaire vise trop haut, le bilan le signale."></a></figure>
+      <figure class="frame"><span class="frame__no">13A</span><img class="frame__img" src="assets/img/luna-ignis-shot-07-class-b-fire.webp" width="1280" height="720" data-i18n-alt="shot.07" alt="Liquide inflammable (classe B). L'eau ferait se propager ce feu. Le scénario apprend à reconnaître la classe du feu avant de choisir l'extincteur."></figure>
+      <figure class="frame"><span class="frame__no">14A</span><a href="projects/biba-showroom.html" aria-label="Hall VR · Congrès SIMDO"><img class="frame__img" src="assets/img/simdo-05-billboard.webp" width="1600" height="900" alt="Hall VR du XXIVe Congrès National SIMDO et annuaire interactif des posters"></a></figure>
+      <figure class="frame"><span class="frame__no">15A</span><img class="frame__img" src="assets/img/luna-ignis-shot-10-oil-fire.webp" width="1280" height="720" data-i18n-alt="shot.10" alt="Couvercle et couverture anti-feu. La scène propose de couper la chaleur et de couvrir le feu, sans jeter d'eau sur l'huile."></figure>
+    </div>
+  </section>
+
+  <section class="work" id="projets" aria-labelledby="work-title">
+    <div class="sec-head">
+      <p class="sec-kicker mono"><span class="sec-kicker__no">01</span><span data-i18n="sec.work">Sélection de travaux · 2024 - 2026</span></p>
+      <h2 class="work__title display" id="work-title" data-i18n="work.title" data-split>Projets</h2>
+    </div>
+
+    <article class="roll roll--feature">
+      <h3 class="roll__name display"><a href="projects/luna-ignis.html">Luna Ignis</a></h3>
+      <div class="roll__info">
+        <p class="roll__meta"><span class="roll__badge" data-i18n="uxr.badge">Phase 0 · Démo</span><span data-i18n="uxr.meta">Produit LunaXR · Formation incendie VR</span></p>
+        <p class="roll__lede" data-i18n="uxr.lede">Former aux <strong>bons réflexes face au feu</strong> sans risque, sans fumée et sans consommables. Cette version valide la <strong>Phase 0</strong> dans le casque avant le déploiement de la plateforme complète.</p>
+        <ul class="roll__chips mono">
+          <li data-i18n="uxr.h1">5 scénarios &amp; 4 extincteurs</li>
+          <li data-i18n="uxr.h2">À venir : Dashboard HSE</li>
+          <li data-i18n="uxr.h3">Suite complète &amp; scénarios sur mesure</li>
+        </ul>
+      </div>
+      <div class="strip" data-develop>
+        <figure class="frame"><span class="frame__no">21A</span><video class="frame__img" data-lazy-video src="assets/video/luna-ignis-teaser.mp4" poster="assets/video/luna-ignis-teaser-poster.webp" width="1280" height="720" muted loop playsinline preload="none" data-i18n-aria="teaser.aria" aria-label="Luna Ignis : extraits de la démo, feu de liquide, étincelles électriques, huile en feu et extinction"></video></figure>
+        <figure class="frame"><span class="frame__no">22A</span><img class="frame__img" src="assets/img/luna-ignis-shot-09-electrical-sparks.webp" width="1280" height="720" loading="lazy" data-i18n-alt="shot.09" alt="Eau sur courant électrique. Le simulateur laisse faire l'erreur : étincelles, puis une voix explique qu'il fallait du CO2 ou de la poudre."></figure>
+        <figure class="frame"><span class="frame__no">23A</span><img class="frame__img" src="assets/img/luna-ignis-shot-11-oil-flare.webp" width="1280" height="720" loading="lazy" data-i18n-alt="shot.11" alt="Eau sur huile enflammée. L'eau se vaporise d'un coup et projette le feu autour du stagiaire. Il vit l'erreur sans aucun danger."></figure>
+        <figure class="frame"><span class="frame__no">24A</span><img class="frame__img" src="assets/img/luna-ignis-shot-08-foam.webp" width="1280" height="720" loading="lazy" data-i18n-alt="shot.08" alt="La mousse étouffe le feu. Elle recouvre le liquide et coupe l'arrivée d'oxygène. Le stagiaire voit la nappe se couvrir à l'écran."></figure>
+        <figure class="frame"><span class="frame__no">25A</span><img class="frame__img" src="assets/img/luna-ignis-shot-13-score.webp" width="1280" height="720" loading="lazy" data-i18n-alt="shot.13" alt="Temps de réaction. Le bilan indique aussi le temps mis pour agir : ici, 9 secondes."></figure>
+      </div>
+      <div class="credits">
+        <p class="credits__h" data-i18n="credits">Générique</p><dl>
+        <div><dt data-i18n="uxr.c1">Rôle</dt><dd data-i18n="uxr.v_c1">Solo · VR, 3D &amp; scénarios</dd></div>
+        <div><dt data-i18n="uxr.c2">Produit</dt><dd>LunaXR</dd></div>
+        <div><dt data-i18n="uxr.c3">Plateformes</dt><dd>PC VR &amp; Meta Quest</dd></div>
+        <div><dt data-i18n="uxr.c4">Statut</dt><dd data-i18n="uxr.v_c4">Phase 0 (Démo)</dd></div>
+      </dl></div>
+      <a class="roll__go" href="projects/luna-ignis.html"><span data-i18n="view">Voir le projet</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </article>
+
+    <article class="roll roll--alt">
+      <h3 class="roll__name display"><a href="projects/biba-showroom.html" data-i18n="biba.name">Hall VR · Congrès SIMDO</a></h3>
+      <div class="roll__info">
+        <p class="roll__meta"><span class="roll__badge" data-i18n="biba.badge">Oct. 2025 · Italie</span><span data-i18n="biba.meta">Discover in 360° pour BIBA Group</span></p>
+        <p class="roll__lede" data-i18n="biba.lede">Déployée sur casques autonomes au <strong>XXIVe Congrès National SIMDO</strong>, l'application transforme des posters médicaux statiques en un hall interactif qui pousse les congressistes à explorer chaque étude.</p>
+        <ul class="roll__chips mono">
+          <li data-i18n="biba.h1">Meta Quest autonome</li>
+          <li data-i18n="biba.h2">Zoom HD, vidéos &amp; mini-jeu</li>
+          <li data-i18n="biba.h3">Bilingue IT / EN</li>
+        </ul>
+      </div>
+      <div class="strip" data-develop>
+        <figure class="frame"><span class="frame__no">31A</span><img class="frame__img" src="assets/img/simdo-05-billboard.webp" width="1600" height="900" loading="lazy" alt="Allée centrale du hall VR du XXIVe Congrès National SIMDO et annuaire interactif des posters"></figure>
+        <figure class="frame"><span class="frame__no">32A</span><img class="frame__img" src="assets/img/simdo-02-zoom.webp" width="1600" height="900" loading="lazy" alt="Système de zoom haute résolution (- / +) pointé au laser VR sur une étude SIMDO"></figure>
+        <figure class="frame"><span class="frame__no">33A</span><img class="frame__img" src="assets/img/simdo-04-trophy.webp" width="1600" height="900" loading="lazy" alt="Trophée doré remporté lors de la chasse aux objets cachés dans le hall VR"></figure>
+      </div>
+      <div class="credits">
+        <p class="credits__h" data-i18n="credits">Générique</p><dl>
+        <div><dt data-i18n="biba.c1">Développement VR (Unity, C#)</dt><dd>Sebastiano L.</dd></div>
+        <div><dt data-i18n="biba.c2">Production</dt><dd>Discover in 360°</dd></div>
+        <div><dt data-i18n="biba.c3">Client</dt><dd>BIBA Group (SIMDO)</dd></div>
+      </dl></div>
+      <a class="roll__go" href="projects/biba-showroom.html"><span data-i18n="view">Voir le projet</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </article>
+
+    <!-- Hidden for now (restore when ready to showcase Tank VR):
+    <article class="roll">
+      <h3 class="roll__name display"><a href="projects/tank-game.html" data-i18n="tank.name">Jeu de chars VR</a></h3>
+      <div class="roll__info">
+        <p class="roll__meta"><span class="roll__badge" data-i18n="tank.badge">Prototype VR</span><span data-i18n="tank.meta">Interactions cockpit · Unity 6 &amp; UltimateXR</span></p>
+        <p class="roll__lede" data-i18n="tank.lede">Remplacer les boutons d'arcade par de <strong>vrais gestes en cockpit</strong> : manivelles, joystick et viseurs manipulés directement à la main pour une immersion crédible et intuitive.</p>
+        <ul class="roll__chips mono">
+          <li data-i18n="tank.h1">Commandes 100% manuelles</li>
+          <li data-i18n="tank.h2">Double grossissement optique</li>
+          <li data-i18n="tank.h3">Base simulateur d'engins</li>
+        </ul>
+      </div>
+      <div class="strip" data-develop>
+        <figure class="frame"><span class="frame__no">41A</span><img class="frame__img" src="assets/img/tank-clay.webp" width="789" height="403" loading="lazy" alt="Modèle du char en rendu argile"></figure>
+        <figure class="frame"><span class="frame__no">42A</span><img class="frame__img" src="assets/img/tank-cockpit.webp" width="900" height="600" loading="lazy" alt="Intérieur du poste de tourelle et commandes en VR"></figure>
+        <figure class="frame"><span class="frame__no">43A</span><img class="frame__img" src="assets/img/tank-exterior.webp" width="900" height="600" loading="lazy" alt="Char texturé en rendu studio"></figure>
+      </div>
+      <div class="credits">
+        <p class="credits__h" data-i18n="credits">Générique</p><dl>
+        <div><dt data-i18n="tank.c1">Conception des interactions VR et du gameplay</dt><dd>Sebastiano L.</dd></div>
+      </dl></div>
+      <a class="roll__go" href="projects/tank-game.html"><span data-i18n="view">Voir le projet</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+    </article>
+    -->
+  </section>
+
+  <section class="about" id="apropos" aria-labelledby="about-title">
+    <div class="sec-head about__head">
+      <p class="sec-kicker mono"><span class="sec-kicker__no">02</span><span data-i18n="sec.about">Profil &amp; parcours</span></p>
+      <h2 class="display" id="about-title" data-i18n="about.title" data-split>Dans la VR depuis 2020.</h2>
+    </div>
+    <figure class="about__media">
+      <div class="about__photo" data-portrait-fx>
+        <img class="frame__img" src="assets/img/portrait-placeholder.svg" width="800" height="1000" loading="lazy" alt="Portrait d'Sebastiano Lombardi">
+        <span class="about__sheen" aria-hidden="true"></span>
+        <span class="about__frame" aria-hidden="true"></span>
+      </div>
+      <figcaption class="about__cap">
+        <span>Sebastiano Lombardi</span>
+        <a class="about__in mono" href="#" target="_blank" rel="noopener noreferrer" aria-label="Profil LinkedIn d'Sebastiano Lombardi">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></svg>
+          <span>LinkedIn ↗</span>
+        </a>
+      </figcaption>
+    </figure>
+    <div class="about__content">
+      <div class="about__text">
+        <p data-i18n="about.p1">Je suis <strong>développeur Full-Stack &amp; XR</strong> et fondateur de <strong>LunaXR</strong>. Passionné de réalité virtuelle depuis 2020, j'ai commencé par développer des applications web et mobiles complètes avant de me lancer dans le développement VR fin 2024.</p>
+        <p data-i18n="about.p4">En 2025, j'ai lancé <strong>LunaXR</strong> pour concevoir des formations et expériences immersives utiles sur le terrain. J'ai le souci du détail et j'aime la recherche : comprendre le métier de mes clients, prototyper vite et affiner chaque geste jusqu'à ce que tout soit fluide dans le casque.</p>
+      </div>
+      <div>
+        <p class="about__subh" data-i18n="about.exp">Parcours &amp; formation</p>
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__date" data-i18n="exp.1.date">2025 - Présent</span>
+            <div class="timeline__body">
+              <h3 data-i18n="exp.1.title">Fondateur &amp; Développeur Full-Stack / XR · LunaXR</h3>
+              <p data-i18n="exp.1.desc">Lancement de LunaXR pour concevoir et déployer des expériences VR et outils associés pour des clients en Xxxxxxx et à l'étranger (simulateur incendie Luna Ignis, hall VR pour le congrès SIMDO en Italie, prototypes d'interactions) sur PC VR et Meta Quest.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date" data-i18n="exp.2.date">2026 - En cours</span>
+            <div class="timeline__body">
+              <h3 data-i18n="exp.2.title">Master Data Engineering &amp; Technologies Web · XXX</h3>
+              <p data-i18n="exp.2.desc">Spécialisation en ingénierie des données, architectures web modernes et systèmes distribués au Xxxxxx Xxxxxxxxx xx Xxxxxxxx (XXX).</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date" data-i18n="exp.3.date">2021 - 2024</span>
+            <div class="timeline__body">
+              <h3 data-i18n="exp.3.title">Licence Systèmes Informatiques · XXX (Mémoire : ENIGMA)</h3>
+              <p data-i18n="exp.3.desc">Licence en Mathématiques et Informatique (spécialité Systèmes Informatiques, soutenue en juillet 2024). Projet de fin d'études : <strong>ENIGMA</strong>, application mobile de messagerie instantanée chiffrée de bout en bout basée sur le protocole Signal (X3DH, Double Ratchet, protection des métadonnées), temps réel WebSockets/Socket.IO, authentification OTP/PIN et stockage chiffré local.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__date" data-i18n="exp.4.date">2023 - 2024</span>
+            <div class="timeline__body">
+              <h3 data-i18n="exp.4.title">Développement Web &amp; E-commerce · Débuts VR (fin 2024)</h3>
+              <p data-i18n="exp.4.desc">Réalisation de sites WordPress sur mesure et d'<strong>EasyStart</strong>, une marketplace WooCommerce multi-vendeurs, suivie de mes premiers prototypes VR sur Unity fin 2024.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <dl class="tools">
+        <div><dt data-i18n="tools.vr">VR / XR</dt><dd>Unity, UltimateXR, C#</dd></div>
+        <div><dt data-i18n="tools.3d">3D</dt><dd>Blender, Substance Painter</dd></div>
+        <div><dt data-i18n="tools.web">Web &amp; mobile</dt><dd>React, React Native (Expo), TypeScript, Node.js, Express, Socket.IO, SQLite, MySQL</dd></div>
+        <div><dt data-i18n="tools.cms">CMS</dt><dd>WordPress, WooCommerce</dd></div>
+        <div><dt data-i18n="tools.design">Design</dt><dd>Figma</dd></div>
+        <div><dt data-i18n="tools.lang">Langues</dt><dd data-i18n="tools.langv">Arabe (maternelle), français, anglais</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="sec-head">
+      <p class="sec-kicker mono"><span class="sec-kicker__no">03</span><span data-i18n="sec.contact">Discutons de votre projet</span></p>
+      <h2 class="display" id="contact-title" data-i18n="contact.title" data-split>Écrivez-moi.</h2>
+    </div>
+    <p class="contact__lede" data-i18n="contact.lede">Un projet de formation, un salon, une idée en réalité virtuelle ? Parlons-en.</p>
+    <a class="contact__mail" href="#">xxxxxxxxxx.xxxxxxxx@xxxxx.xxx</a>
+    <ul class="contact__list">
+      <li><a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 19l1.2-3.6A8 8 0 1 1 9 18.6z"/></svg>WhatsApp · +XXX XXX XX XX XX</a></li>
+      <li><a href="#" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 0 1 6 0v4"/></svg>LinkedIn</a></li>
+    </ul>
+    <footer class="footer">
+      <div class="footer__brand"><svg class="footer__logo" viewBox="0 0 194 44" width="150" height="34" role="img" aria-label="LunaXR"><path class="logo-accent" d="M15 8 C28 1, 50 4, 52 20 C54 34, 34 43, 12 39 C29 39, 44 31, 44 20 C44 10, 30 6, 15 8 Z"/><path class="logo-fg" d="M11 13 H33 Q39 13 39 19 V26 Q39 32 33 32 H28 C26 32 25 28.5 22 28.5 C19 28.5 18 32 16 32 H11 Q5 32 5 26 V19 Q5 13 11 13 Z"/><path class="logo-bg" d="M12 16.5 H32 Q35.5 16.5 35.5 20 V24.5 Q35.5 28 32 28 H27.5 C25.5 28 24.5 25.2 22 25.2 C19.5 25.2 18.5 28 16.5 28 H12 Q8.5 28 8.5 24.5 V20 Q8.5 16.5 12 16.5 Z"/><path class="logo-accent" d="M27.5 18 H31 L28.2 26.5 H24.7 Z"/><path class="logo-fg" d="M62 12 H65.6 V28.5 H76 V32 H62 Z M81 12 H84.6 V25.2 C84.6 27.6 86.2 28.8 89 28.8 C91.8 28.8 93.4 27.6 93.4 25.2 V12 H97 V25.4 C97 29.8 93.8 32.3 89 32.3 C84.2 32.3 81 29.8 81 25.4 Z M103 32 V12 H106.6 L116.4 26.2 V12 H120 V32 H116.4 L106.6 17.8 V32 Z"/><path class="logo-fg" fill-rule="evenodd" d="M132.5 12 H136.5 L144 32 H140.1 L138.3 27 H130.7 L128.9 32 H125 Z M131.9 23.6 H137.1 L134.5 16.2 Z"/><path class="logo-accent" d="M150 12 H154.4 L168 32 H163.6 Z M163.6 12 H168 L154.4 32 H150 Z"/><path class="logo-accent" fill-rule="evenodd" d="M173 12 H183.5 C187.8 12 190.4 14.4 190.4 18.2 C190.4 21.1 188.7 23.1 185.9 23.9 L191.2 32 H186.8 L182 24.5 H176.6 V32 H173 Z M176.6 15.4 V21.2 H183.2 C185.5 21.2 186.8 20.1 186.8 18.3 C186.8 16.5 185.5 15.4 183.2 15.4 Z"/></svg><span>© 2026 LunaXR · Sebastiano Lombardi · Xxxxx, Xxxxxxx</span></div>
+      <a href="#top" data-i18n="footer.top">Haut de page</a>
+    </footer>
+  </section>
+</main>
+
+<script src="assets/vendor/gsap/gsap.min.js" defer></script>
+<script src="assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/gsap/SplitText.min.js" defer></script>
+<script src="assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/site.js" defer></script>
+</body>
+</html>

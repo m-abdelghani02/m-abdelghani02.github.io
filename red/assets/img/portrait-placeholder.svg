@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Photo masquée">
+<rect width="800" height="1000" fill="#1b1411"/>
+<rect x="24" y="24" width="752" height="952" fill="none" stroke="#3a2e28" stroke-width="2"/>
+<circle cx="400" cy="395" r="140" fill="#3a2e28"/>
+<path d="M130 960 C130 740 250 640 400 640 C550 640 670 740 670 960 Z" fill="#3a2e28"/>
+<text x="400" y="900" text-anchor="middle" font-family="monospace" font-size="26" fill="#6b5a50" letter-spacing="6">PHOTO MASQUÉE</text>
+</svg>
