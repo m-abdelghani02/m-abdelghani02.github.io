@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luna Ignis · Abdelghani Medjadji, LunaXR</title>
+<meta name="description" content="Luna Ignis : formation incendie en réalité virtuelle développée par Abdelghani Medjadji (LunaXR). Extincteurs, scénarios, narration en français et bilan.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Luna Ignis · Abdelghani Medjadji, LunaXR">
+<meta property="og:description" content="Luna Ignis : formation incendie en réalité virtuelle développée par Abdelghani Medjadji (LunaXR). Extincteurs, scénarios, narration en français et bilan.">
+<meta property="og:image" content="https://m-abdelghani02.github.io/assets/img/luna-ignis-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#120c0a">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t;var l=localStorage.getItem("lang")||(/^en/i.test(navigator.language)?"en":"fr");document.documentElement.lang=l}catch(e){}})()</script>
+<link rel="stylesheet" href="../assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="../css/site.css">
+<script type="importmap">{"imports":{"three":"../assets/vendor/three/three.module.min.js","three/addons/":"../assets/vendor/three/addons/"}}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+<header class="nav" id="nav">
+  <a class="brand" href="../index.html">Abdelghani Medjadji <svg class="brand__logo" viewBox="0 0 194 44" width="115" height="26" role="img" aria-label="LunaXR"><path class="logo-accent" d="M15 8 C28 1, 50 4, 52 20 C54 34, 34 43, 12 39 C29 39, 44 31, 44 20 C44 10, 30 6, 15 8 Z"/><path class="logo-fg" d="M11 13 H33 Q39 13 39 19 V26 Q39 32 33 32 H28 C26 32 25 28.5 22 28.5 C19 28.5 18 32 16 32 H11 Q5 32 5 26 V19 Q5 13 11 13 Z"/><path class="logo-bg" d="M12 16.5 H32 Q35.5 16.5 35.5 20 V24.5 Q35.5 28 32 28 H27.5 C25.5 28 24.5 25.2 22 25.2 C19.5 25.2 18.5 28 16.5 28 H12 Q8.5 28 8.5 24.5 V20 Q8.5 16.5 12 16.5 Z"/><path class="logo-accent" d="M27.5 18 H31 L28.2 26.5 H24.7 Z"/><path class="logo-fg" d="M62 12 H65.6 V28.5 H76 V32 H62 Z M81 12 H84.6 V25.2 C84.6 27.6 86.2 28.8 89 28.8 C91.8 28.8 93.4 27.6 93.4 25.2 V12 H97 V25.4 C97 29.8 93.8 32.3 89 32.3 C84.2 32.3 81 29.8 81 25.4 Z M103 32 V12 H106.6 L116.4 26.2 V12 H120 V32 H116.4 L106.6 17.8 V32 Z"/><path class="logo-fg" fill-rule="evenodd" d="M132.5 12 H136.5 L144 32 H140.1 L138.3 27 H130.7 L128.9 32 H125 Z M131.9 23.6 H137.1 L134.5 16.2 Z"/><path class="logo-accent" d="M150 12 H154.4 L168 32 H163.6 Z M163.6 12 H168 L154.4 32 H150 Z"/><path class="logo-accent" fill-rule="evenodd" d="M173 12 H183.5 C187.8 12 190.4 14.4 190.4 18.2 C190.4 21.1 188.7 23.1 185.9 23.9 L191.2 32 H186.8 L182 24.5 H176.6 V32 H173 Z M176.6 15.4 V21.2 H183.2 C185.5 21.2 186.8 20.1 186.8 18.3 C186.8 16.5 185.5 15.4 183.2 15.4 Z"/></svg></a>
+  <nav class="nav__links" id="menu" aria-label="Principale">
+    <a href="../index.html#projets" data-i18n="nav.work">Projets</a>
+    <a href="../index.html#apropos" data-i18n="nav.about">À propos</a>
+    <a href="../index.html#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="nav__tools">
+    <button class="pill" type="button" data-lang-toggle data-i18n="nav.lang" data-i18n-aria="nav.lang.aria" aria-label="Switch to English">EN</button>
+    <button class="pill" type="button" data-theme-toggle data-i18n-aria="nav.theme.aria" aria-label="Changer de thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+    <a class="pill pill--cta" href="../index.html#contact"><span data-i18n="nav.cta">Discutons</span><span aria-hidden="true">→</span></a>
+    <button class="pill menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu data-i18n="nav.menu">Menu</button>
+  </div>
+</header>
+<main id="main">
+  <section class="p-hero" aria-labelledby="p-title">
+    <a class="p-back" href="../index.html#projets"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 8H2M7 3L2 8l5 5"/></svg><span data-i18n="back">Tous les projets</span></a>
+    <h1 class="display" id="p-title" data-split>Luna Ignis</h1>
+    <p class="roll__meta" data-i18n="uxr.meta">Produit LunaXR · Simulateur de formation incendie · Phase 0 (Démo)</p>
+  </section>
+  <figure class="p-cover p-film" data-film>
+    <video data-showcase preload="none" playsinline poster="../assets/video/luna-ignis-showcase-dashboard-poster.webp" width="1280" height="720" data-i18n-aria="film.aria" aria-label="Luna Ignis : vidéo de présentation de la démo avec le concept de tableau de bord formateur, 1 min 20, avec voix et sous-titres">
+      <source src="../assets/video/luna-ignis-showcase-dashboard-720.mp4" type="video/mp4">
+      <track kind="captions" srclang="fr" label="Français" src="../assets/video/luna-ignis-showcase.fr.vtt">
+    </video>
+    <button class="p-film__play" type="button" data-film-play data-i18n-aria="film.play.aria" aria-label="Lire la vidéo de présentation avec le son"><span class="p-film__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></span><span class="p-film__label mono"><span data-i18n="film.play">Lire la vidéo</span><span class="p-film__dur" data-film-dur>1:20</span></span></button>
+    <div class="p-film__subs" data-film-subs aria-hidden="true"></div>
+    <div class="p-demo">
+      <a class="btn" href="../demo/"><span data-i18n="demo.cta">Essayer le tableau de bord</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+      <p class="p-demo__note mono" data-i18n="demo.note">Démo interactive du futur espace formateur HSE</p>
+    </div>
+    <figcaption class="p-film__cap mono"><span class="p-film__no">01A</span><span data-i18n="film.cap">Démo VR + concept de tableau de bord formateur · voix et sons d'origine · sous-titres en français</span></figcaption>
+  </figure>
+  <section class="p-body">
+    <div class="p-body__text">
+      <div class="case__block">
+        <h2 class="case__h" data-i18n="case.goal">Contexte &amp; objectif</h2>
+        <p data-i18n="uxr.g1">En formation incendie classique, il est difficile de reproduire en sécurité un feu électrique ou un feu d'huile en cuisine, et coûteux de laisser chaque participant s'exercer autant de fois qu'il faut. Luna Ignis vise à former efficacement aux vrais gestes en VR, sans danger ni consommables. La version présentée ici constitue la <strong>Phase 0</strong> : une première démonstration complète validant l'expérience dans le casque.</p>
+      </div>
+      <div class="case__block">
+        <h2 class="case__h" data-i18n="case.solution">Ce qui a été mis en place (Phase 0)</h2>
+        <ul class="case__list">
+          <li data-i18n="uxr.s1"><strong>Cinq scénarios concrets :</strong> feu solide, feu de liquide, feu électrique, feu d'huile en cuisine et épreuve chronométrée, avec quatre types d'extincteurs adaptés.</li>
+          <li data-i18n="uxr.s2"><strong>Réactions réalistes aux erreurs :</strong> utiliser le mauvais agent (comme de l'eau sur de l'huile ou un feu électrique) aggrave la situation pour marquer les esprits.</li>
+          <li data-i18n="uxr.s3"><strong>Prise en main immédiate :</strong> guidage vocal en français, repères visuels, mains fantômes, courtes vidéos explicatives et bilan noté en fin de session.</li>
+        </ul>
+      </div>
+      <div class="case__block">
+        <h2 class="case__h" data-i18n="case.value">Valeur ajoutée &amp; résultats</h2>
+        <ul class="case__list">
+          <li data-i18n="uxr.v1"><strong>Zéro danger, coût maîtrisé :</strong> entraînement répétable à volonté sans fumée, sans risque de brûlure et sans recharger d'extincteurs.</li>
+          <li data-i18n="uxr.v2"><strong>Autonomie pour les débutants :</strong> même un participant qui n'a jamais mis de casque VR comprend chaque geste dès la première session.</li>
+          <li data-i18n="uxr.v3"><strong>Compatible PC VR et Meta Quest :</strong> base technique validée et prête pour l'extension vers un produit entreprise complet.</li>
+        </ul>
+      </div>
+      <div class="case__block">
+        <h2 class="case__h" data-i18n="case.roadmap">Suite du projet (après la Phase 0)</h2>
+        <ul class="case__list">
+          <li data-i18n="uxr.r1"><strong>Tableau de bord formateur &amp; HSE :</strong> suivi individuel de chaque stagiaire, historique des sessions, scores, progression et rapports de formation.</li>
+          <li data-i18n="uxr.r2"><strong>Suite complète de formation :</strong> ajout progressif de nouveaux modules de sécurité et de parcours structurés par niveau.</li>
+          <li data-i18n="uxr.r3"><strong>Scénarios sur mesure :</strong> adaptation des environnements, équipements et risques propres à chaque entreprise ou site industriel.</li>
+        </ul>
+      </div>
+    </div>
+    <aside>
+      <div class="credits"><p class="credits__h" data-i18n="credits">Générique</p><dl><div><dt data-i18n="uxr.c1">Rôle</dt><dd data-i18n="uxr.v_c1">Solo · VR, 3D &amp; scénarios</dd></div><div><dt data-i18n="uxr.c2">Produit</dt><dd>LunaXR</dd></div><div><dt data-i18n="uxr.c3">Plateformes</dt><dd>PC VR &amp; Meta Quest</dd></div><div><dt data-i18n="uxr.c4">Statut</dt><dd data-i18n="uxr.v_c4">Phase 0 (Démo)</dd></div></dl></div>
+      <div class="credits"><p class="credits__h" data-i18n="p.stack">Outils</p><p>Unity 6 (URP), UltimateXR, C#, Blender, Substance Painter, SteamVR, Meta Quest</p></div>
+    </aside>
+  </section>
+  <section class="p-gallery" aria-labelledby="g-title">
+    <h2 id="g-title" data-i18n="p.gallery">Images</h2>
+    <div class="strip" data-develop><figure class="frame frame--full"><span class="frame__no">01</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-01-class-a-fire-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-01-class-a-fire-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-01-class-a-fire-titled.webp 1920w" sizes="92vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.01" alt="Voix et texte à l'écran. Avant d'agir, une voix en français explique les gestes. La consigne reste affichée à côté du feu."></figure><figure class="frame"><span class="frame__no">02</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-02-grab-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-02-grab-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-02-grab-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.02" alt="Un panneau par agent. Chaque support indique sur quels feux l'extincteur s'utilise et ceux où il est interdit, avec les pictogrammes réglementaires."></figure><figure class="frame"><span class="frame__no">03</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-03-pin-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-03-pin-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-03-pin-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.03" alt="Retirer la goupille. La goupille se retire à la main : c'est le premier des quatre gestes de la méthode."></figure><figure class="frame"><span class="frame__no">04</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-04-spray-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-04-spray-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-04-spray-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.04" alt="Température en direct. La jauge baisse quand le jet vise la base des flammes. Si le stagiaire vise trop haut, le bilan le signale."></figure><figure class="frame"><span class="frame__no">05</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-05-fire-out-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-05-fire-out-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-05-fire-out-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.05" alt="Contrôle de l'extinction. Le cercle passe au vert une fois le foyer éteint. La consigne rappelle de balayer autour pour éviter une reprise."></figure><figure class="frame"><span class="frame__no">06</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-06-debrief-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-06-debrief-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-06-debrief-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.06" alt="Note sur 100. Après chaque scénario, le stagiaire reçoit une note, un point réussi et un point à corriger."></figure><figure class="frame"><span class="frame__no">07</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-07-class-b-fire-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-07-class-b-fire-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-07-class-b-fire-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.07" alt="Liquide inflammable (classe B). L'eau ferait se propager ce feu. Le scénario apprend à reconnaître la classe du feu avant de choisir l'extincteur."></figure><figure class="frame"><span class="frame__no">08</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-08-foam-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-08-foam-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-08-foam-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.08" alt="La mousse étouffe le feu. Elle recouvre le liquide et coupe l'arrivée d'oxygène. Le stagiaire voit la nappe se couvrir à l'écran."></figure><figure class="frame"><span class="frame__no">09</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-09-electrical-sparks-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-09-electrical-sparks-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-09-electrical-sparks-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.09" alt="Eau sur courant électrique. Le simulateur laisse faire l'erreur : étincelles, puis une voix explique qu'il fallait du CO2 ou de la poudre."></figure><figure class="frame"><span class="frame__no">10</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-10-oil-fire-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-10-oil-fire-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-10-oil-fire-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.10" alt="Couvercle et couverture anti-feu. La scène propose de couper la chaleur et de couvrir le feu, sans jeter d'eau sur l'huile."></figure><figure class="frame"><span class="frame__no">11</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-11-oil-flare-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-11-oil-flare-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-11-oil-flare-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.11" alt="Eau sur huile enflammée. L'eau se vaporise d'un coup et projette le feu autour du stagiaire. Il vit l'erreur sans aucun danger."></figure><figure class="frame"><span class="frame__no">12</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-12-powder-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-12-powder-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-12-powder-titled.webp 1920w" sizes="(max-width: 520px) 100vw, (max-width: 900px) 50vw, 33vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.12" alt="Choix sans consigne. Le stagiaire regarde le feu et choisit lui-même son extincteur en quelques secondes. Ici, la poudre pour un feu de gaz."></figure><figure class="frame frame--full"><span class="frame__no">13</span><img class="frame__img frame__img--169" src="../assets/img/luna-ignis-shot-13-score-titled-1280.webp" srcset="../assets/img/luna-ignis-shot-13-score-titled-1280.webp 1280w, ../assets/img/luna-ignis-shot-13-score-titled.webp 1920w" sizes="92vw" width="1920" height="1080" loading="lazy" data-i18n-alt="shot.13" alt="Temps de réaction. Le bilan indique aussi le temps mis pour agir : ici, 9 secondes."></figure></div>
+  </section>
+  <a class="p-next" href="biba-showroom.html"><small class="mono" data-i18n="p.next">Projet suivant</small><span class="display" data-i18n="biba.name">Hall VR · Congrès SIMDO</span></a>
+  <section class="contact p-contact" aria-labelledby="contact-title">
+    <h2 class="display" id="contact-title" data-i18n="contact.title">Écrivez-moi.</h2>
+    <p class="contact__lede" data-i18n="contact.lede">Un projet de formation, un salon, une idée en réalité virtuelle ? Parlons-en.</p>
+    <a class="contact__mail" href="mailto:abdelghani.medjadji@gmail.com">abdelghani.medjadji@gmail.com</a>
+    <footer class="footer"><div class="footer__brand"><svg class="footer__logo" viewBox="0 0 194 44" width="150" height="34" role="img" aria-label="LunaXR"><path class="logo-accent" d="M15 8 C28 1, 50 4, 52 20 C54 34, 34 43, 12 39 C29 39, 44 31, 44 20 C44 10, 30 6, 15 8 Z"/><path class="logo-fg" d="M11 13 H33 Q39 13 39 19 V26 Q39 32 33 32 H28 C26 32 25 28.5 22 28.5 C19 28.5 18 32 16 32 H11 Q5 32 5 26 V19 Q5 13 11 13 Z"/><path class="logo-bg" d="M12 16.5 H32 Q35.5 16.5 35.5 20 V24.5 Q35.5 28 32 28 H27.5 C25.5 28 24.5 25.2 22 25.2 C19.5 25.2 18.5 28 16.5 28 H12 Q8.5 28 8.5 24.5 V20 Q8.5 16.5 12 16.5 Z"/><path class="logo-accent" d="M27.5 18 H31 L28.2 26.5 H24.7 Z"/><path class="logo-fg" d="M62 12 H65.6 V28.5 H76 V32 H62 Z M81 12 H84.6 V25.2 C84.6 27.6 86.2 28.8 89 28.8 C91.8 28.8 93.4 27.6 93.4 25.2 V12 H97 V25.4 C97 29.8 93.8 32.3 89 32.3 C84.2 32.3 81 29.8 81 25.4 Z M103 32 V12 H106.6 L116.4 26.2 V12 H120 V32 H116.4 L106.6 17.8 V32 Z"/><path class="logo-fg" fill-rule="evenodd" d="M132.5 12 H136.5 L144 32 H140.1 L138.3 27 H130.7 L128.9 32 H125 Z M131.9 23.6 H137.1 L134.5 16.2 Z"/><path class="logo-accent" d="M150 12 H154.4 L168 32 H163.6 Z M163.6 12 H168 L154.4 32 H150 Z"/><path class="logo-accent" fill-rule="evenodd" d="M173 12 H183.5 C187.8 12 190.4 14.4 190.4 18.2 C190.4 21.1 188.7 23.1 185.9 23.9 L191.2 32 H186.8 L182 24.5 H176.6 V32 H173 Z M176.6 15.4 V21.2 H183.2 C185.5 21.2 186.8 20.1 186.8 18.3 C186.8 16.5 185.5 15.4 183.2 15.4 Z"/></svg><span>© 2026 LunaXR · Abdelghani Medjadji · Blida, Algérie</span></div><a href="#main" data-i18n="footer.top">Haut de page</a></footer>
+  </section>
+</main>
+<script src="../assets/vendor/gsap/gsap.min.js" defer></script>
+<script src="../assets/vendor/gsap/ScrollTrigger.min.js" defer></script>
+<script src="../assets/vendor/gsap/SplitText.min.js" defer></script>
+<script src="../assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="../js/i18n.js" defer></script>
+<script src="../js/site.js" defer></script>
+</body>
+</html>

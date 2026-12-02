@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tableau de bord formateur · Luna Ignis · LunaXR</title>
+<meta name="description" content="Tableau de bord formateur interactif de Luna Ignis : suivi des stagiaires, scénarios incendie VR, analyses et rapports HSE.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#120c0a">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<div class="concept-bar">
+  <a class="concept-bar__back" href="../projects/luna-ignis.html"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 8H2M7 3L2 8l5 5"/></svg>Retour au portfolio</a>
+</div>
+
+<div class="app">
+  <aside class="side" aria-label="Navigation du tableau de bord">
+    <div class="side__brand">
+      <p class="side__name">Luna Ignis</p>
+      <p class="side__role mono">Espace formateur</p>
+    </div>
+    <nav class="side__nav" aria-label="Sections">
+      <a href="#vue" data-view="vue"><span class="side__mark" aria-hidden="true"></span><svg class="side__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span class="side__lbl">Vue d'ensemble</span><span class="side__short" aria-hidden="true">Vue</span></a>
+      <a href="#stagiaires" data-view="stagiaires"><span class="side__mark" aria-hidden="true"></span><svg class="side__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.2 2.9-5.5 6.5-5.5s6.5 2.3 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17.5 14.5c2.2 0 4 1.4 4 3.8"/></svg><span class="side__lbl">Stagiaires</span><span class="side__short" aria-hidden="true">Équipe</span></a>
+      <a href="#sessions" data-view="sessions"><span class="side__mark" aria-hidden="true"></span><svg class="side__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span class="side__lbl">Sessions</span><span class="side__short" aria-hidden="true">Sessions</span></a>
+      <a href="#scenarios" data-view="scenarios"><span class="side__mark" aria-hidden="true"></span><svg class="side__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3c2 3.5 5 5.5 5 10a5 5 0 1 1-10 0c0-2.5 1.2-4.6 2.5-6.2C10 8.5 11 9.5 12 10c-.2-2.6-.6-4.8 0-7z"/></svg><span class="side__lbl">Scénarios</span><span class="side__short" aria-hidden="true">Scénarios</span></a>
+      <a href="#rapports" data-view="rapports"><span class="side__mark" aria-hidden="true"></span><svg class="side__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h6M9 16h4"/></svg><span class="side__lbl">Rapports HSE</span><span class="side__short" aria-hidden="true">Rapports</span></a>
+      <button type="button" class="side__soon" data-soon="Paramètres"><span class="side__mark" aria-hidden="true"></span><svg class="side__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></svg><span class="side__lbl">Paramètres</span><span class="tag mono">Bientôt</span></button>
+    </nav>
+  </aside>
+
+  <div class="work">
+    <header class="top">
+      <h1 class="top__title" id="view-title" tabindex="-1">Vue d'ensemble</h1>
+      <label class="top__group">
+        <span class="top__group-k mono">Groupe</span>
+        <select id="group" class="mono"></select>
+      </label>
+      <div class="top__tools">
+        <button class="tour-trigger" type="button" id="tour-btn" aria-label="Lancer la visite guidée"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.1-2.4 3.4M12 17.2h.01"/></svg><span>Visite guidée</span></button>
+        <button class="icon-btn" type="button" id="theme-btn" aria-label="Passer au thème clair"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+      </div>
+    </header>
+
+    <main id="main" class="view" tabindex="-1">
+      <noscript><p class="empty">Cette démo a besoin de JavaScript pour afficher les écrans.</p></noscript>
+    </main>
+  </div>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-name" hidden></aside>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<div class="tour" id="tour" role="dialog" aria-modal="true" aria-labelledby="tour-title" hidden>
+  <div class="tour__backdrop" id="tour-backdrop"></div>
+  <div class="tour__spot" id="tour-spot" aria-hidden="true"></div>
+  <div class="tour__card" id="tour-card">
+    <div class="tour__head">
+      <span class="tour__step mono" id="tour-step">01 / 07</span>
+      <button type="button" class="tour__close" id="tour-close" aria-label="Fermer la visite guidée">×</button>
+    </div>
+    <h2 class="tour__title" id="tour-title"></h2>
+    <p class="tour__body" id="tour-body"></p>
+    <div class="tour__foot">
+      <div class="tour__dots" id="tour-dots" aria-hidden="true"></div>
+      <div class="tour__actions">
+        <button type="button" class="tour__btn tour__btn--ghost" id="tour-prev">Précédent</button>
+        <button type="button" class="tour__btn tour__btn--primary" id="tour-next">Suivant</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
